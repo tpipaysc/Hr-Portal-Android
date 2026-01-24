@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+
+    <!-- Eye outer shape -->
+    <path
+        android:pathData="M2.408,10C4.317,7 7.058,5.267 10,5.267C12.942,5.267 15.683,7 17.592,10C15.683,13 12.942,14.733 10,14.733C7.058,14.733 4.317,13 2.408,10Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#7A5AF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- Eye center (pupil) -->
+    <path
+        android:pathData="M10,7.5C8.62,7.5 7.5,8.62 7.5,10C7.5,11.38 8.62,12.5 10,12.5C11.38,12.5 12.5,11.38 12.5,10C12.5,8.62 11.38,7.5 10,7.5Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#7A5AF8"
+        android:strokeWidth="1.5"/>
+</vector>

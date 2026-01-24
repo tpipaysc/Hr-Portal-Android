@@ -1,0 +1,52 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    >
+
+    <!-- Curved Gradient Background -->
+    <View
+        android:id="@+id/bgCurve"
+        android:layout_width="match_parent"
+        android:layout_height="370dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/bg_splash_circle"
+        android:layout_alignParentTop="true"
+        />
+
+    <!-- Illustration Image -->
+    <ImageView
+        android:id="@+id/imgSplash"
+        android:layout_width="360dp"
+        android:layout_height="360dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:src="@drawable/splash_one_img"
+        android:scaleType="fitCenter"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgSplash"
+        android:layout_marginTop="4dp"
+        android:text="Welcome to HR Portal!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1C1C1C"
+        android:gravity="center"/>
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="16dp"
+        android:text="Make Smart Decisions! Set clear timelines for projects and celebrate your achievements!"
+        android:textSize="14sp"
+        android:textColor="@color/slate_blue_gray"
+        android:gravity="center"/>
+
+</RelativeLayout>

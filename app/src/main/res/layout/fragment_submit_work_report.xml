@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_bottom_sheet_white"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_purple_gradient_top"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ivHeaderIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_leave_paper"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="12dp"
+            android:layout_toEndOf="@id/ivHeaderIcon"
+            android:text="Submit Work Report"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/cross_icon"
+            app:tint="@color/white" />
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Project Name" />
+
+            <EditText
+                android:id="@+id/etProjectName"
+                style="@style/InputStyle"
+                android:hint="e.g., Employee Dashboard, HR Module"
+                android:inputType="text" />
+
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Tasks Done Today *" />
+
+            <EditText
+                android:id="@+id/etTasksDone"
+                style="@style/InputStyle"
+                android:gravity="top"
+                android:minHeight="120dp" />
+
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Issues Faced" />
+
+            <EditText
+                android:id="@+id/etIssues"
+                style="@style/InputStyle"
+                android:gravity="top"
+                android:minHeight="100dp" />
+
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Next Day Plan" />
+
+            <EditText
+                android:id="@+id/etNextPlan"
+                style="@style/InputStyle"
+                android:gravity="top"
+                android:minHeight="100dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCancel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_cancel_button"
+                    android:text="Cancel"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1.2"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:background="@drawable/bg_submit_button_large"
+                    android:drawableStart="@drawable/ic_check_circle"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="8dp"
+                    android:paddingHorizontal="16dp"
+                    android:text="Submit Report"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

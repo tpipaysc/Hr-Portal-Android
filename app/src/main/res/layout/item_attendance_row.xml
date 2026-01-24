@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date : 2025-12-21"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/black" />
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status : Present"
+            android:textSize="13sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="4dp" />
+
+        <!-- In Time -->
+        <TextView
+            android:id="@+id/tvInTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="In Time : 09:36:00"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Out Time -->
+        <TextView
+            android:id="@+id/tvOutTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Out Time : 18:45:00"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Working Hours -->
+        <TextView
+            android:id="@+id/tvWorkingHours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Working Hours : 09:40 hrs"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

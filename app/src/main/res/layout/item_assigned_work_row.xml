@@ -1,0 +1,260 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    android:background="@drawable/bg_bacground_border"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="28 Dec 2024, 00:00"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvStatusSelect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/bg_status_badge"
+                android:drawableStart="@drawable/ic_check_circle"
+                android:drawablePadding="6dp"
+                android:gravity="center"
+                android:drawableEnd="@drawable/dropdown_icon_blue"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:textStyle="bold"
+                android:text="In Progress"
+                android:textColor="@color/royal_indigo"
+                android:textSize="12sp" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tvProject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="HR Dashboard"
+            android:textColor="@color/royal_indigo"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_details_box"
+            android:orientation="vertical"
+            android:padding="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Work Details"
+                android:textColor="@color/royal_indigo"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="12sp"
+                android:text="Design and develop employee leave management module"
+                android:textColor="@color/blue_gray" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_notes_box"
+            android:orientation="vertical"
+            android:padding="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notes"
+                android:textSize="16sp"
+                android:textColor="@color/royal_indigo"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvNotes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="12sp"
+                android:text="Frontend components completed, API integration in progress"
+                android:textColor="@color/blue_gray" />
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Out Time : 18:45:00"
+                android:textSize="12sp"
+                android:textColor="@color/blue_gray"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+
+        <EditText
+            android:id="@+id/etNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Add notes..."
+            android:layout_marginTop="6dp"
+            android:paddingVertical="16dp"
+            android:paddingHorizontal="12dp"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:layout_gravity="center"
+            android:gravity="center|start|top"
+            android:background="@drawable/edittext_bg"/>
+
+        <TextView
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rechange_createac_button"
+            android:backgroundTint="#9059F8"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:text="Update Status"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</LinearLayout>
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<androidx.cardview.widget.CardView-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_margin="6dp"-->
+<!--    app:cardCornerRadius="8dp"-->
+<!--    app:cardElevation="2dp">-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="vertical"-->
+<!--        android:padding="12dp">-->
+
+<!--        &lt;!&ndash; Date &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvDate"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Date : 2025-12-21"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="14sp"-->
+<!--            android:textColor="@color/black" />-->
+
+<!--        &lt;!&ndash; Status &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvProject"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Status : Present"-->
+<!--            android:textSize="13sp"-->
+<!--            android:textColor="@color/black"-->
+<!--            android:layout_marginTop="4dp" />-->
+
+<!--        &lt;!&ndash; In Time &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvDetails"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="In Time : 09:36:00"-->
+<!--            android:textSize="13sp"-->
+<!--            android:layout_marginTop="4dp" />-->
+
+<!--        &lt;!&ndash; Out Time &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvStatus"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Out Time : 18:45:00"-->
+<!--            android:textSize="13sp"-->
+<!--            android:layout_marginTop="4dp" />-->
+
+<!--        &lt;!&ndash; Working Hours &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvNotes"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Working Hours : 09:40 hrs"-->
+<!--            android:textSize="13sp"-->
+<!--            android:textStyle="bold"-->
+<!--            android:layout_marginTop="4dp" />-->
+<!--        &lt;!&ndash; Update Section &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:layout_marginTop="10dp">-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/tvStatusSelect"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:padding="10dp"-->
+<!--                android:text="Pending"-->
+<!--                android:background="@drawable/bg_spinner_like"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:drawableEnd="@drawable/ic_arrow_drop_down"-->
+<!--                android:layout_marginTop="6dp"/>-->
+
+
+<!--            <EditText-->
+<!--                android:id="@+id/etNote"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:hint="Add notes..."-->
+<!--                android:layout_marginTop="6dp"-->
+<!--                android:paddingVertical="16dp"-->
+<!--                android:paddingHorizontal="12dp"-->
+<!--                android:textSize="12dp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:gravity="center|start|top"-->
+<!--                android:background="@drawable/edittext_bg"/>-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/btnUpdate"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Update"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="16sp"-->
+<!--                android:gravity="center"-->
+<!--                android:paddingVertical="12dp"-->
+<!--                android:textStyle="bold"-->
+<!--                android:background="@drawable/rechange_createac_button"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:backgroundTint="#1D546C"-->
+<!--                android:layout_marginTop="8dp"-->
+<!--              />-->
+<!--        </LinearLayout>-->
+
+
+<!--    </LinearLayout>-->
+
+<!--</androidx.cardview.widget.CardView>-->
+
+
