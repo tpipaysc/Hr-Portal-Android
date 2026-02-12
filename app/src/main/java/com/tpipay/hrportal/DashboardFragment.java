@@ -32,7 +32,7 @@ public class DashboardFragment extends Fragment {
     private DashboardAttendanceViewModel viewModel;
     private String token;
     private TextView  txtAttendance, txtView;
-    private EditText etdate;
+    private TextView etdate;
 
     private int selectedMonth;
     private int selectedYear;

@@ -2,14 +2,20 @@ package com.tpipay.hrportal;
 
 import android.app.DownloadManager;
 
+import java.util.List;
+
+import okhttp3.MultipartBody;
+import okhttp3.RequestBody;
 import retrofit2.Call;
 import retrofit2.http.Body;
 import retrofit2.http.Field;
 import retrofit2.http.FormUrlEncoded;
 import retrofit2.http.GET;
 import retrofit2.http.Header;
+import retrofit2.http.Multipart;
 import retrofit2.http.POST;
 import retrofit2.http.PUT;
+import retrofit2.http.Part;
 import retrofit2.http.Path;
 import retrofit2.http.Query;
 
@@ -109,6 +115,62 @@ public interface ApiService {
     Call<CommonResponse> changePassword(
             @Header("Authorization") String token,
             @Body ChangePasswordRequest request
+    );
+
+    @GET("my-documents")
+    Call<MyDocumentsResponse> getMyDocuments(
+            @Header("Authorization") String token,
+            @Header("Accept") String accept
+    );
+
+    @GET("policies")
+    Call<CompanyPoliciesResponse> getCompanyPolicies(
+            @Header("Authorization") String token,
+            @Header("Accept") String accept
+    );
+
+    @POST("resignation")
+    @FormUrlEncoded
+    Call<ResignationResponse> submitResignation(
+            @Header("Authorization") String token,
+
+            @Field("employee_name") String employeeName,
+            @Field("department") String department,
+            @Field("designation") String designation,
+            @Field("email") String email,
+            @Field("resignation_date") String resignationDate,
+            @Field("last_working_date") String lastWorkingDate,
+            @Field("notice_period") String noticePeriod,
+            @Field("manager_name") String managerName,
+            @Field("reason") String reason,
+            @Field("handover_details") String handoverDetails
+    );
+
+    @GET("my-resignation")
+    Call<ResignationItem> getMyResignations(
+            @Header("Authorization") String token
+    );
+
+
+    // ✅ GET Certificates
+    @GET("staff/documents")
+    Call<MyCertificatesResponse> getCertificates(
+            @Header("Authorization") String token
+    );
+
+    // ✅ POST Upload Certificate
+    @Multipart
+    @POST("staff/documents")
+    Call<UploadCertificateResponse> uploadCertificate(
+            @Header("Authorization") String token,
+            @Part("doc_label") RequestBody docLabel,
+            @Part MultipartBody.Part docFile
+    );
+
+    @POST("staff/documents/{id}")
+    Call<CommonResponse> deleteCertificate(
+            @Header("Authorization") String token,
+            @Path("id") int id
     );
 }
 

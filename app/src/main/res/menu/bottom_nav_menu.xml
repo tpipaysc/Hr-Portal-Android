@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_attendance"
+        android:icon="@drawable/attendedance_svg"
+        android:title="Attendance" />
+
+    <item
+        android:id="@+id/nav_leave"
+        android:icon="@drawable/leave_icon_new"
+        android:title="Leave" />
+
+<!--    android:icon="@drawable/ic_leave_blue"-->
+
+    <item
+        android:id="@+id/nav_reports"
+        android:icon="@drawable/reports_svg"
+        android:title="Reports" />
+
+    <item
+        android:id="@+id/nav_assigned"
+        android:icon="@drawable/assigned_svg"
+        android:title="Assigned" />
+
+</menu>

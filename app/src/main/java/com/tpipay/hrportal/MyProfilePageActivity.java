@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -14,6 +15,8 @@ public class MyProfilePageActivity extends AppCompatActivity {
     private LinearLayout linearEditProfile;
     private LinearLayout linear_changepassword,linear_certificates,linear_mydoc,linear_companypolicies,linear_resgination;
     private LinearLayout linearlogout;
+    TextView tvUserName, tvUserRole;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +26,15 @@ public class MyProfilePageActivity extends AppCompatActivity {
         SharedPreferences prefs =
                 getSharedPreferences("APP_PREF", MODE_PRIVATE);
         token = prefs.getString("token", "");
+
+        String name = prefs.getString("name", "User");
+        String role = prefs.getString("role", "");
+
+        tvUserName = findViewById(R.id.tvUserName);
+        tvUserRole = findViewById(R.id.tvUserRole);
+
+        tvUserName.setText(name);
+        tvUserRole.setText(role);
 
         linearEditProfile = findViewById(R.id.linear_editprofile);
         linear_changepassword = findViewById(R.id.linear_changepassword);

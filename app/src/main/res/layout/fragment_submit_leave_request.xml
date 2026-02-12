@@ -152,7 +152,6 @@
                     android:layout_height="wrap_content"
                     android:text="Reason"
                     android:textColor="@color/royal_indigo"
-
                     android:textSize="13sp"
                     android:textStyle="bold" />
 
@@ -194,8 +193,7 @@
                 android:layout_height="32dp"
                 android:background="@drawable/bg_icon_circle"
                 android:padding="6dp"
-                android:src="@drawable/ic_folder"
-              />
+                android:src="@drawable/ic_folder" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -225,8 +223,7 @@
             <ImageView
                 android:layout_width="60dp"
                 android:layout_height="60dp"
-                android:src="@drawable/ic_empty_leaves_circle"
-              />
+                android:src="@drawable/ic_empty_leaves_circle" />
 
             <TextView
                 android:layout_width="wrap_content"

@@ -4,6 +4,8 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
@@ -16,6 +18,7 @@ public class NotificationFragment extends Fragment {
 
     private RecyclerView rvNotifications;
     private NotificationAdapter adapter;
+    private ImageView btnBack;
 
     @Nullable
     @Override
@@ -25,9 +28,18 @@ public class NotificationFragment extends Fragment {
         View view = inflater.inflate(R.layout.fragment_notification, container, false);
 
         rvNotifications = view.findViewById(R.id.rvNotifications);
+        btnBack = view.findViewById(R.id.btnBack);
         rvNotifications.setLayoutManager(new LinearLayoutManager(getContext()));
 
         setupDummyData();
+
+
+        btnBack.setOnClickListener(v ->
+                requireActivity()
+                        .getSupportFragmentManager()
+                        .popBackStack()
+        );
+
 
         return view;
     }
@@ -51,4 +63,6 @@ public class NotificationFragment extends Fragment {
         adapter = new NotificationAdapter(list);
         rvNotifications.setAdapter(adapter);
     }
+
+
 }
