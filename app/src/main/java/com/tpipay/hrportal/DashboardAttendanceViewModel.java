@@ -24,13 +24,3 @@ public class DashboardAttendanceViewModel extends ViewModel {
 }
 
 
-//public class DashboardAttendanceViewModel extends ViewModel {
-//
-//    private final DashboardAttendanceRepository repository =
-//            new DashboardAttendanceRepository();
-//
-//    public LiveData<List<AttendanceDayModel>> getLast7Days(String token) {
-//        return repository.fetchLast7Days(token);
-//    }
-//}
-

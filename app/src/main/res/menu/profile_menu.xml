@@ -5,7 +5,10 @@
         android:id="@+id/menu_edit_profile"
         android:title="my profile page"
         android:icon="@drawable/ic_edit"/>
-
+    <item
+        android:id="@+id/menu_checkin_history"
+        android:title="Check-In / Check-Out History"
+        android:icon="@drawable/ic_history"/>
     <item
         android:id="@+id/menu_logout"
         android:title="Logout"

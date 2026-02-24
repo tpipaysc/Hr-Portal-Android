@@ -13,6 +13,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -30,6 +31,7 @@ public class DashboardFragment extends Fragment {
     private TextView tvPresentCount, tvLeaveCount;
 
     private DashboardAttendanceViewModel viewModel;
+    CheckInOutViewModel checkInOutViewModel;
     private String token;
     private TextView  txtAttendance, txtView;
     private TextView etdate;
@@ -61,6 +63,21 @@ public class DashboardFragment extends Fragment {
 
         rvBirthdayMonth = view.findViewById(R.id.rv_birthday_month);
         tvNoBirthday = view.findViewById(R.id.tv_no_birthday);
+
+        checkInOutViewModel = new ViewModelProvider(this)
+                .get(CheckInOutViewModel.class);
+        TextView tvCheckIn = view.findViewById(R.id.tvCheckIn);
+        TextView tvCheckOut = view.findViewById(R.id.tvCheckOut);
+
+        tvCheckIn.setOnClickListener(v -> {
+            callCheckInOutApi("checkin");
+        });
+
+        // ✅ CHECK-OUT
+        tvCheckOut.setOnClickListener(v -> {
+            callCheckInOutApi("checkout");
+        });
+
 
         rvBirthdayMonth.setLayoutManager(
                 new GridLayoutManager(requireContext(), 1)
@@ -158,6 +175,28 @@ public class DashboardFragment extends Fragment {
         return view;
     }
 
+    private void callCheckInOutApi(String type) {
+
+        checkInOutViewModel.checkInOut(token, type)
+                .observe(getViewLifecycleOwner(), response -> {
+
+                    if (response != null) {
+                        Toast.makeText(
+                                requireContext(),
+                                response.getMessage(),
+                                Toast.LENGTH_SHORT
+                        ).show();
+                    } else {
+                        Toast.makeText(
+                                requireContext(),
+                                "Something went wrong",
+                                Toast.LENGTH_SHORT
+                        ).show();
+                    }
+                });
+    }
+
+
     private void observeBirthdays() {
 
         birthdayViewModel.getBirthdays(token)
@@ -191,43 +230,3 @@ public class DashboardFragment extends Fragment {
 
 }
 
-//
-//public class DashboardFragment extends Fragment {
-//
-//    private RecyclerView rvLast7Days;
-//    private DashboardAttendanceViewModel viewModel;
-//    private String token;
-//
-//    @Nullable
-//    @Override
-//    public View onCreateView(@NonNull LayoutInflater inflater,
-//                             @Nullable ViewGroup container,
-//                             @Nullable Bundle savedInstanceState) {
-//
-//        View view = inflater.inflate(R.layout.fragment_dashboard, container, false);
-//
-//        rvLast7Days = view.findViewById(R.id.rvLast7DaysAttendance);
-//
-//        rvLast7Days.setLayoutManager(
-//                new GridLayoutManager(requireContext(), 3)
-//        );
-//
-//        SharedPreferences prefs =
-//                requireContext().getSharedPreferences("APP_PREF", MODE_PRIVATE);
-//        token = prefs.getString("token", "");
-//
-//        viewModel = new ViewModelProvider(this)
-//                .get(DashboardAttendanceViewModel.class);
-//
-//        viewModel.getLast7Days(token)
-//                .observe(getViewLifecycleOwner(), list -> {
-//                    rvLast7Days.setAdapter(
-//                            new DashboardAttendanceAdapter(list)
-//                    );
-//                });
-//
-//        return view;
-//    }
-//}
-//
-//

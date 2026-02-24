@@ -2,6 +2,8 @@ package com.tpipay.hrportal;
 
 import android.app.DownloadManager;
 
+import androidx.lifecycle.LiveData;
+
 import java.util.List;
 
 import okhttp3.MultipartBody;
@@ -172,5 +174,17 @@ public interface ApiService {
             @Header("Authorization") String token,
             @Path("id") int id
     );
+
+    @POST("checkin-checkout")
+    Call<CommonResponse> checkInOut(
+            @Header("Authorization") String token,
+            @Body CheckInOutRequest request
+    );
+
+
+    @GET("checkin-checkout/history")
+    Call<CheckInOutHistoryResponse>
+    getCheckInOutHistory(@Header("Authorization") String token);
 }
+
 

@@ -108,7 +108,10 @@ public class HomeActivity extends AppCompatActivity {
                 startActivity(new Intent(this, MyProfilePageActivity.class));
                 return true;
             }
-
+            if (item.getItemId() == R.id.menu_checkin_history) {
+                loadFragment(new CheckInOutHistoryFragment());
+                return true;
+            }
             if (item.getItemId() == R.id.menu_logout) {
                 logout();
                 return true;
